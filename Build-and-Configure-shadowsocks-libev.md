@@ -11,7 +11,8 @@ cat /etc/shadowsocks-libev/config.json
 "fast_open": false,   
 "workers": 100    
  }
-* Run shadowsoks server.by cmd:`nohup /usr/local/bin/ss-server /etc/shadowsocks-libev/config.json >/dev/null 2>&1 &`   
+* Run shadowsoks server.by cmd:    
+`nohup /usr/local/bin/ss-server /etc/shadowsocks-libev/config.json >/dev/null 2>&1 &`   
 I also add this cmd to rc.local.when machine init,shadowsocks will start.
 *Checkout the process pid and service's listening port:  
 `ps -ef|grep ss-server`    
