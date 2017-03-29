@@ -1,5 +1,5 @@
 ## Connectivity
-For to some reasons, internet accessibilities in xx area has been somewhat restricted.I need do something to get the code.
+For to some reasons,I can not access Chromium OS's source code directly.So building a shadowsocks server to solve it.
 ### Build and Configure shadowsocks-libev
 ### Configure shadowsocks client and proxy server in loacl machine.
 ### Over the wall new (git and repo) !! 
