@@ -3,7 +3,7 @@ For to some reasons,I can not access Chromium OS's source code directly.So build
 ### Build and Configure shadowsocks-libev
 There are manay way to install shadowsocks,i install it from source.you follow this:
 `https://github.com/shadowsocks/shadowsocks-libev`
-### Configure shadowsocks client and proxy server in loacl machine.
+### Config shadowsocks client && proxy server on loacl machine.
 ### Over the wall new (git and repo) !! 
 ## Build Chromium OS
 ## Deploy to VM
