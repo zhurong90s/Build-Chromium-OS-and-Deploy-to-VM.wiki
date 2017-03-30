@@ -11,7 +11,7 @@
 `make -j4`    
 `make install`    
 * Create config file like this:   
-`cat root/shadowsocks/etc/shadowsocks-libev/config.json`    
+`cat /root/shadowsocks/etc/shadowsocks-libev/config.json`    
 ``````
 {
 "server":"0.0.0.0",
