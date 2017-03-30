@@ -1,4 +1,4 @@
-* I install it from source,follow this:[ https://github.com/shadowsocks/shadowsocks-libev ]( https://github.com/shadowsocks/shadowsocks-libev ).You can also find other methods to install in that page.
+* I install it from source,follow this page:[ https://github.com/shadowsocks/shadowsocks-libev ]( https://github.com/shadowsocks/shadowsocks-libev ).You can also find other methods to install in that page.
 * I am not sure whether you also need to create the config file,if you install it by apt or yum.My config file like :  
 cat /etc/shadowsocks-libev/config.json       
 {  
