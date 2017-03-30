@@ -19,5 +19,5 @@ Create a config file for shadowsocks server,i am not sure whether you also need 
 ### Over the wall new (git and repo) !! 
 ## Build Chromium OS
 ## Deploy to VM
-## Config VM Network and Setup SSH access to your test image (from host to vm).
+## Config VM Network && Setup SSH (from host to vm).
 
