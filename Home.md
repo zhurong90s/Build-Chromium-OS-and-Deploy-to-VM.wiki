@@ -25,7 +25,7 @@
 }
 ````````
 * Start service in the background    
-`nohup /root/shadowsocks/usr/local/bin/ss-server /root/shadowsocks/etc/shadowsocks-libev/config.json >/dev/null 2>&1 &`
+`nohup /root/shadowsocks/usr/local/bin/ss-server -c /root/shadowsocks/etc/shadowsocks-libev/config.json >/dev/null 2>&1 &`
 * Checkout service listening port    
 `netstat -ltpn |grep ss-server`
 `````
@@ -87,7 +87,7 @@ Follow this page to build.[https://www.chromium.org/chromium-os/developer-guide]
 My CPU do not support KVM.So when I run `./image_to_vm.sh --board=${BOARD}` cmd,i get an error.My solution is disable kvm and setup network by tun/tap.
 * Find vm image outside the chroot.My path is:    
 `/home/xxx/chromiumos/src/build/images/x86-generic/R59-9403.0.2017_03_27_2225-a1/chromiumos_qemu_image.bin`
-* Setup Linux birdge and tap1 devices.      
+* Setup Linux birdge and tap0 devices.      
 `sudo apt install bridge-utils`    
 `sudo apt install uml-utilities`
 `tunctl -u $(whoami)`    
